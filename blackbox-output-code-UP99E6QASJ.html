@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessio.nl - Gadgets & Accessoires voor Dagelijks Gebruik</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        .hero { background: linear-gradient(135deg, #e3f2fd, #f3e5f5); color: #333; padding: 100px 0; text-align: center; position: relative; }
+        .hero h1 { font-weight: 600; font-size: 3rem; }
+        .product-card { background: #fff; border: none; box-shadow: 0 10px 20px rgba(0,0,0,0.1); margin: 20px 0; transition: transform 0.3s ease, box-shadow 0.3s ease; border-radius: 15px; overflow: hidden; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+        .product-card img { transition: transform 0.3s ease; }
+        .product-card:hover img { transform: scale(1.05); }
+        .btn-primary { background: linear-gradient(45deg, #007bff, #0056b3); border: none; border-radius: 25px; padding: 12px 30px; font-weight: 600; }
+        .btn-primary:hover { background: linear-gradient(45deg, #0056b3, #003d82); }
+        .section-title { font-weight: 600; color: #007bff; margin-bottom: 40px; text-align: center; }
+        .navbar { background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .navbar-brand { font-weight: 600; font-size: 1.5rem; }
+        .cart-icon { position: relative; }
+        .cart-badge { position: absolute; top: -10px; right: -10px; background: #dc3545; color: white; border-radius: 50%; padding: 2px 6px; font-size: 0.8rem; }
+        .trust-badges { text-align: center; margin: 20px 0; }
+        .trust-badges i { margin: 0 10px; color: #28a745; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        footer { background: #343a40; color: white; padding: 40px 0; text-align: center; }
+        .footer-links { list-style: none; padding: 0; }
+        .footer-links li { display: inline; margin: 0 15px; }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Accessio.nl</a>
+            <div class="d-flex align-items-center">
+                <a href="#cart" class="cart-icon me-3">
+                    <i class="fas fa-shopping-cart fa-lg"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Producten</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Over Ons</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Homepage (Hero) -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Ontdek Gadgets & Accessoires voor Dagelijks Gebruik</h1>
+            <p class="lead">Van telefoonhouders tot LED-verlichting – probleemoplossers voor tech-liefhebbers en fietsrijders. Start klein, schaal op met content en ads. Dropshipping uit China voor maximale marge.</p>
+            <a href="#products" class="btn btn-primary btn-lg me-3"><i class="fas fa-shopping-bag"></i> Bekijk Producten</a>
+            <a href="#blog" class="btn btn-outline-primary btn-lg"><i class="fab fa-tiktok"></i> TikTok Ideeën</a>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <div class="trust-badges">
+        <i class="fas fa-shield-alt"></i> Veilig Betalen
+        <i class="fas fa-truck"></i> Snelle Verzending
+        <i class="fas fa-undo"></i> 30 Dagen Retour
+    </div>
+
+    <!-- Producten Sectie (3 Producten) -->
+    <section id="products" class="container my-5 fade-in">
+        <h2 class="section-title">Onze Top 3 Gadgets & Accessoires</h2>
+        <p class="text-center mb-4">Een mix voor dagelijks gebruik: tech voor jongeren, mobility voor fietsrijders. Kies één om mee te beginnen – test met content!</p>
+        <div class="row">
+            <!-- Product 1 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/400x300?text=Waterdichte+Houder" alt="Waterdichte fiets telefoonhouder" class="img-fluid">
+                    <div class="p-4">
+                        <h4>Waterdichte Fiets Telefoonhouder</h4>
+                        <p class="text-muted">€29,95 (Inkoop: €8-€15, Marge: 💸💸💸). Magnetisch en waterdicht – lost glij-problemen op tijdens ritten.</p>
+                        <button class="btn btn-primary w-100 add-to-cart" data-product="Waterdichte Fiets Telefoonhouder"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/400x300?text=Handwarmers" alt="Handwarmers voor stuur" class="img-fluid">
+                    <div class="p-4">
+                        <h4>Handwarmers voor Stuur</h4>
+                        <p class="text-muted">€34,95 (Inkoop: €10-€15). ❄️ Houd handen warm – ideaal voor koude dagen.</p>
+                        <button class="btn btn-primary w-100 add-to-cart" data-product="Handwarmers voor Stuur"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/400x300?text=LED+Verlichting" alt="LED fietsverlichting" class="img-fluid">
+                    <div class="p-4">
+                        <h4>LED Fietsverlichting (USB)</h4>
+                        <p class="text-muted">€39,95 (Inkoop: €12-€18). 💡 Oplaadbaar en helder – veilig in het donker.</p>
+                        <button class="btn btn-primary w-100 add-to-cart" data-product="LED Fietsverlichting"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Sectie (Voor Content) -->
+    <section id="blog" class="bg-light py-5 fade-in">
+        <div class="container">
+            <h2 class="section-title">Blog: TikTok Content Ideeën</h2>
+            <p class="text-center mb-4">Maak eerst organisch: probleem → oplossing. Hier 3 hooks voor je video's.</p>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body text-center">
+                            <i class="fab fa-tiktok fa-2x text-primary mb-3"></i>
+                            <h5>Hook 1: POV Regenrit</h5>
+                            <p>"Als je telefoon altijd wegglijdt in de regen... Dit lost het op! #Gadget"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body text-center">
+                            <i class="fab fa-tiktok fa-2x text-primary mb-3"></i>
+                            <h5>Hook 2: Unboxing Warmte</h5>
+                            <p>"Koude handen? Deze warmers maken verschil! Unboxing + test."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body text-center">
+                            <i class="fab fa-tiktok fa-2x text-primary mb-3"></i>
+                            <h5>Hook 3: Nacht Verlichting</h5>
+                            <p>"Zichtbaar blijven – LED review voor dagelijks gebruik! #Accessoire"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Over Ons -->
+    <section id="about" class="container my-5 fade-in">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>Over Accessio.nl</h2>
+                <p>Een mix van gadgets voor tech-gebruikers en fietsrijders. Volg het plan: product kiezen, site bouwen, content maken, samples na interesse, ads opschalen. Dropshipping voor gemak.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://via.placeholder.com/500x300?text=Ons+Team" alt="Over ons" class="img-fluid rounded">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-primary text-white py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Ons</h2>
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Naam">
+                </div>
+                <div class="col-md-6">
+                    <input type="email" class="form-control" placeholder="Email">
+                </div>
+                <div class="col-12">
+                    <textarea class="form-control" rows="4" placeholder="Bericht"></textarea>
+                </div>
+                <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-light"><i class="fas fa-paper-plane"></i> Verstuur</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="container my-5 fade-in">
+        <h2 class="section-title">Veelgestelde Vragen</h2>
+        <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Hoe werkt dropshipping?</button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">We bestellen bij AliExpress na jouw aankoop – geen voorraad eerst.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Wanneer voorraad inslaan?</button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">Alleen na dagelijkse sales – dan 10-30 stuks lokaal.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="#products">Producten</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <p class="mt-3">&copy; 2023 Accessio.nl. Alle rechten voorbehouden. <i class="fab fa-tiktok"></i> <i class="fab fa-instagram"></i></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Fade-in animatie bij scrollen
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Simpele winkewagen functionaliteit
+        let cartCount = 0;
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', () => {
+                cartCount++;
+                document.getElementById('cart-count').textContent = cartCount;
+                alert('Toegevoegd aan winkelwagen!');
+            });
+        });
+    </script>
+</body>
+</html>
